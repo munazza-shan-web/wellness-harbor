@@ -1,0 +1,5 @@
+# WellnessHarbor currently declares zero authorized ad sellers.
+# OWNER ACTION: When Google AdSense provides your real ads.txt entry,
+# copy the complete line from your AdSense account into this file without
+# a comment prefix. Publish it at https://YOUR-PUBLIC-DOMAIN/ads.txt.
+# Keep only entries for the advertising service you actually use.
